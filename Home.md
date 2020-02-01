@@ -1,5 +1,5 @@
 # Idea
-You have to operate a machine that produces _repairium_. You win the level, once you have produced a certain amount of _repairium_. The rate at which the machine produces _repairium_ depends on the overall condition of the different parts of the machine. The better the condition, the more it produces.
+You have to operate a machine that produces _repairium_. You win the level, once you have produced a certain amount of _repairium_. The rate at which the machine produces _repairium_ depends on the overall condition of the different parts of the machine. The better the condition, the more it produces. While the machine is running, its parts will deteriorate, which will negatively affect the overall condition.
 
 You can repair parts of the machine by using some of your _repairium_. Each repair has a high initial cost when it is started. Continuing the repair will cost much less, but depends on how long it goes on.
 
