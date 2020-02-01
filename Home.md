@@ -5,12 +5,21 @@ You can repair parts of the machine by using some of your _repairium_. Each repa
 
 Parts of the machine have different repair costs and also different impact on overall condition of the machine.
 
+# Levels
+## Level 1 
+ * 1 Gearbox
+## Level 2
+ * 2 Gearboxes
+ 
 # Machine description
 Depending on the level, the machine consists of different number and different kind of parts.
 
 ## Machine parts
-* Gearbox
-* Hamsterwheel
+### Gearbox
+Durability always visible, linear wear.
+
+### Hamsterwheel
+
 * Engine
 * Flux capacitor
 * ...
