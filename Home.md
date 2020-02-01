@@ -27,8 +27,6 @@ Depending on the level, the machine consists of different number and different k
  * Durability not visible unless below 30%
  * Wears very slowly with "jumps" down (20%-30% at a time)
 
-### Engine
-
 ### Flux capacitor
  * Durability goes up and down unpredictably. (Mostly down, though)
 
