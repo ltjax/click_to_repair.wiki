@@ -41,3 +41,7 @@ Depending on the level, the machine consists of different number and different k
 ### Lightbulb
  * Does not affect quality when broken.
  * Makes all durabilities visible.
+
+## Effects
+ * Shake when machine breaks
+ * "Blip" when machine is close to breaking down
