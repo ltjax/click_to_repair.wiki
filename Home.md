@@ -40,4 +40,4 @@ Depending on the level, the machine consists of different number and different k
 
 ### Lightbulb
  * Does not affect quality when broken.
- * Makes durabilities visible.
+ * Makes all durabilities visible.
