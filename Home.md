@@ -11,11 +11,12 @@ Parts of the machine have different repair costs and also different impact on ov
 ## Level 2
  * 2 Gearboxes
 ## Level 3
- * 1 Piston
+ * 1 Engine
  * 1 Gearbox
 ## Level 4
- * 2 Piston
+ * 2 Engine
  * 2 Gearbox
+ * 1 Lightbulb
  
 # Machine description
 Depending on the level, the machine consists of different number and different kind of parts.
@@ -25,7 +26,7 @@ Depending on the level, the machine consists of different number and different k
  * Durability always visible below 80%, linear wear.
  * Durability always visible under mouse.
 
-### Piston
+### Engine
  * Wears down faster when machine goes green (shake while green)
  * Continue to shake for some time after going green
  * Slowler wear in medium
