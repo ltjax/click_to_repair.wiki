@@ -45,3 +45,7 @@ Depending on the level, the machine consists of different number and different k
 ## Effects
  * Shake when machine breaks
  * "Blip" when machine is close to breaking down
+
+# Acknowledgements
+ * Additional sound effects from [https://www.zapsplat.com](https://www.zapsplat.com)
+ * Other sound effects from [https://opengameart.org/](https://opengameart.org/)
