@@ -16,7 +16,12 @@ Depending on the level, the machine consists of different number and different k
 
 ## Machine parts
 ### Gearbox
-Durability always visible, linear wear.
+ * Durability always visible, linear wear.
+
+### Piston
+ * Wears down faster when machine goes green (shake while green)
+ * Continue to shake for some time after going green
+ * Slowler wear in medium
 
 ### Hamsterwheel
  * Durability not visible unless below 30%
