@@ -49,3 +49,7 @@ Depending on the level, the machine consists of different number and different k
 # Acknowledgements
  * Additional sound effects from [https://www.zapsplat.com](https://www.zapsplat.com)
  * Other sound effects from [https://opengameart.org/](https://opengameart.org/)
+ * Music tracks:
+   * https://opengameart.org/content/soul-star
+   * https://opengameart.org/content/metallic-mistress
+   * https://opengameart.org/content/electric-exodus
